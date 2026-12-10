@@ -7,7 +7,8 @@ The project analyzes 4,745 rental property listings across six major Indian citi
 
 ## 📊 Dashboard Preview
 
-<img width="1917" height="697" alt="image" src="https://github.com/user-attachments/assets/c4deca53-fa01-4791-a0d1-3ec3918e2e9a" />
+<img width="1801" height="666" alt="image" src="https://github.com/user-attachments/assets/5d246b04-cde5-46c7-a742-b4d7e9222e10" />
+
 
 
 ## 🎯 Business Objectives
